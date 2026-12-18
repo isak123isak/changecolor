@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <title>Change Color</title>
+</head>
+<body>
+    <style>
+        body {
+            background-color: white;
+            height: 100vh;
+        }
+
+        h1 {
+            text-align: center;
+            display: block;
+            background-color: red;
+            width: 300px;
+            position: absolute;
+            border-radius: 5px;
+            left: 45%;
+            bottom: 700px;
+            cursor: pointer;
+            
+        }
+
+        h1:hover {
+            text-align: center;
+            display: block;
+            color: yellow;
+            background-color: red;
+            width: 300px;
+            position: absolute; 
+            border-radius: 5px; 
+            left: 45%;
+            bottom: 700px;
+            cursor: pointer;          
+        }
+
+        button {
+            text-align: center;
+            position: absolute;
+            height: 50px;
+            width: 120px;
+            border-radius: 4px;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+            bottom: 50%;
+            left: 43%;
+         }
+
+         button
+
+         button::before{
+            top: 0;
+            left: 0;
+            background-color: red;
+
+         }
+
+         button:hover  {
+            text-align: center;
+            position: absolute;
+            height: 50px;
+            width: 120px;
+            border-radius: 8px;
+            color: rgb(138, 121, 121);
+            background-color: chartreuse;
+            font-weight: bold;
+            cursor: pointer;
+            bottom: 50%;
+            left: 43%;
+         }
+
+        
+
+    
+        input {
+            text-align: center;
+            position: absolute;
+            height: 40px;
+            width: 180px;
+            bottom: 50%;
+            left: 50%;
+
+        }
+
+        img {
+            height: 50px;
+            width: 50px;
+            align-items: center;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: 1ms;
+            position: relative;
+            cursor: pointer;
+            transition: 2ms;
+        }
+         
+            img:hover {
+            height: 50px;
+            width: 50px;
+            align-items: center;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: 1ms;
+            position: relative;
+            border: 2px solid black;
+            transition: 2ms;
+        }
+
+   .icons {
+        position: absolute;
+        bottom: 0%;
+   }
+
+    </style>
+
+    <h1>Change Color</h1>
+
+    <div class="icons">
+        <a href="https://www.facebook.com/">
+        <img a src="facebook.jpeg"></a>
+        <a href="https://www.youtube.com/">
+        <img src="yotube.png"></a>
+    </div>
+    
+    <!-- 1. Inputfelt der brukeren skriver inn en farge -->
+    <input type="text" id="fargeInput" placeholder="Skriv farge (f.eks. red, blue)">
+    
+    <!-- 2. Knapp som kaller funksjonen når den trykkes -->
+    <button onclick="endreFarge()">Change-Color</button>
+
+    <script>
+        function endreFarge() {
+            // 3. Bruk document.getElementById til å hente fargen og 4. lagre i en variabel
+            let valgtFarge = document.getElementById("fargeInput").value;
+            
+            // 5. Endre bakgrunnsfargen på hele siden (body)
+            document.body.style.backgroundColor = valgtFarge;
+        }
+    </script>
+
+</body>
+</html>
